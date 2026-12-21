@@ -1,0 +1,1 @@
+alert("Welcome and choose link which you wmat to open");
