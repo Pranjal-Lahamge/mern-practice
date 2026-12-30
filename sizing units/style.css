@@ -1,0 +1,17 @@
+body {
+    background-color: rgb(12, 224, 231);
+}
+
+.card {
+    width: 55%;               /* Uses % to size the card cleanly */
+    margin: 2rem auto;        /* Uses rem + auto to center the card */
+    padding: 1.5rem;          /* Uses rem for inner spacing */
+    background-color: white;  /* Gives the card a distinct background */
+    border-radius: 1rem;      /* Uses rem for rounded corners */
+    box-sizing: border-box;
+}
+
+.card img {
+    width: 100%;              /* Uses % so image matches the heading & paragraph width */
+    border-radius: 0.5rem;
+}
