@@ -18,13 +18,13 @@
             text-shadow: 5px 3px 13px  crimson;
         }
 
-        p
-        {
-           outline-style: solid;
-           outline-color: blue;
-           outline-width: 1px;
-           
-        }
+       .outline-box {
+    border: 2px solid black;
+    outline: 3px solid blue;
+    outline-offset: 6px; /* Creates a clean gap between the border and the outline */
+    padding: 8px;
+}
+
     </style>
 </head>
 <body>
@@ -32,10 +32,11 @@
         <h2 class="text-shadow">
             This is example for text shadow
         </h2>
+        <h1 class="outline-box">Example of outline</h1>
         <p>
-           <h1> example of outline </h1>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet consequatur asperiores nihil. Recusandae repellat corrupti dolore, distinctio quibusdam saepe necessitatibus culpa repellendus quam ducimus et labore qui veritatis mollitia architecto.
         </p>
     </div>
 </body>
+
 </html>
