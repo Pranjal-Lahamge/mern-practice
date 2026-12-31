@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+       *{
+        padding: 3px;
+        margin: 3px;
+       }
+       .parent {
+    border: red 5px solid;
+    width: 600px;
+    height: 1500px;       /* Makes the page scrollable! */
+    margin: auto;
+    position: relative;
+}
+
+.box1 {
+    border: rgb(70, 2, 31) 3px solid;
+    background-color: rgb(205, 8, 90);
+    width: 100%;          /* Full navbar width */
+    height: 60px;         /* Slim navbar height */
+    margin: auto;
+    position: sticky;
+    top: 0px;
+    z-index: 10;          
+}
+
+.box2 {
+    border: rgb(3, 66, 13) 3px solid;
+    background: rgb(10, 232, 47);
+    width: 80%;
+    height: 220px;
+    margin: 20px auto;
+    position: relative;
+    left: 20px;
+}
+
+.box3 {
+    border: rgb(81, 101, 4) 3px solid;
+    background: rgb(189, 235, 5);
+    width: 80%;
+    height: 220px;
+    position: absolute;
+    bottom: 20px;         
+    right: 10%;
+}
+
+.box4 {
+    border: rgb(68, 34, 2) 3px solid;
+    background: rgb(242, 119, 4);
+    width: 150px;         
+    height: 60px;
+    position: fixed;
+    bottom: 20px;         
+    right: 20px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <nav class="box box1"></nav>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+    </div>
+</body>
+</html>
